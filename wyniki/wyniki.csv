@@ -1,0 +1,141 @@
+﻿dane;n;algorytm;porownania;zapisy;czas_ms
+losowe;100;Bąbelkowe (Bubble);4929;4578;0.753
+losowe;100;Przez wybór (Selection);4950;182;0.432
+losowe;100;Przez wstawianie (Insertion);2388;4578;0.56
+losowe;100;Przez scalanie (Merge);541;672;0.234
+losowe;100;Szybkie (Quick);611;646;0.132
+losowe;100;Przez kopcowanie (Heap);1033;1178;0.201
+losowe;100;sorted() – Timsort;;;0.002
+losowe;250;Bąbelkowe (Bubble);30972;30918;4.872
+losowe;250;Przez wybór (Selection);31125;490;2.622
+losowe;250;Przez wstawianie (Insertion);15701;30918;3.507
+losowe;250;Przez scalanie (Merge);1677;1994;0.669
+losowe;250;Szybkie (Quick);2284;2566;0.423
+losowe;250;Przez kopcowanie (Heap);3212;3534;0.614
+losowe;250;sorted() – Timsort;;;0.006
+losowe;500;Bąbelkowe (Bubble);124254;121150;20.539
+losowe;500;Przez wybór (Selection);124750;982;11.475
+losowe;500;Przez wstawianie (Insertion);61070;121150;14.569
+losowe;500;Przez scalanie (Merge);3839;4488;1.624
+losowe;500;Szybkie (Quick);5074;4562;1.072
+losowe;500;Przez kopcowanie (Heap);7408;8058;1.434
+losowe;500;sorted() – Timsort;;;0.025
+losowe;1000;Bąbelkowe (Bubble);498015;483500;84.852
+losowe;1000;Przez wybór (Selection);499500;1984;44.86
+losowe;1000;Przez wstawianie (Insertion);242742;483500;60.507
+losowe;1000;Przez scalanie (Merge);8694;9976;3.552
+losowe;1000;Szybkie (Quick);10668;10972;2.315
+losowe;1000;Przez kopcowanie (Heap);16903;18212;3.216
+losowe;1000;sorted() – Timsort;;;0.058
+losowe;2000;Bąbelkowe (Bubble);1994814;1943710;351.085
+losowe;2000;Przez wybór (Selection);1999000;3982;175.007
+losowe;2000;Przez wstawianie (Insertion);973847;1943710;248.237
+losowe;2000;Przez scalanie (Merge);19430;21952;8.093
+losowe;2000;Szybkie (Quick);23935;22674;5.172
+losowe;2000;Przez kopcowanie (Heap);37688;40358;7.314
+losowe;2000;sorted() – Timsort;;;0.128
+posortowane;100;Bąbelkowe (Bubble);99;0;0.01
+posortowane;100;Przez wybór (Selection);4950;0;0.427
+posortowane;100;Przez wstawianie (Insertion);99;0;0.011
+posortowane;100;Przez scalanie (Merge);316;672;0.188
+posortowane;100;Szybkie (Quick);480;252;0.094
+posortowane;100;Przez kopcowanie (Heap);1081;1280;0.209
+posortowane;100;sorted() – Timsort;;;0.001
+posortowane;250;Bąbelkowe (Bubble);249;0;0.023
+posortowane;250;Przez wybór (Selection);31125;0;2.603
+posortowane;250;Przez wstawianie (Insertion);249;0;0.026
+posortowane;250;Przez scalanie (Merge);983;1994;0.575
+posortowane;250;Szybkie (Quick);1503;508;0.251
+posortowane;250;Przez kopcowanie (Heap);3363;3856;0.643
+posortowane;250;sorted() – Timsort;;;0.001
+posortowane;500;Bąbelkowe (Bubble);499;0;0.051
+posortowane;500;Przez wybór (Selection);124750;0;10.93
+posortowane;500;Przez wstawianie (Insertion);499;0;0.058
+posortowane;500;Przez scalanie (Merge);2216;4488;1.306
+posortowane;500;Szybkie (Quick);3498;1020;0.607
+posortowane;500;Przez kopcowanie (Heap);7756;8708;1.526
+posortowane;500;sorted() – Timsort;;;0.003
+posortowane;1000;Bąbelkowe (Bubble);999;0;0.105
+posortowane;1000;Przez wybór (Selection);499500;0;43.821
+posortowane;1000;Przez wstawianie (Insertion);999;0;0.12
+posortowane;1000;Przez scalanie (Merge);4932;9976;2.931
+posortowane;1000;Szybkie (Quick);7987;2044;1.347
+posortowane;1000;Przez kopcowanie (Heap);17583;19416;3.311
+posortowane;1000;sorted() – Timsort;;;0.005
+posortowane;2000;Bąbelkowe (Bubble);1999;0;0.218
+posortowane;2000;Przez wybór (Selection);1999000;0;174.111
+posortowane;2000;Przez wstawianie (Insertion);1999;0;0.246
+posortowane;2000;Przez scalanie (Merge);10864;21952;6.391
+posortowane;2000;Szybkie (Quick);17964;4092;3.027
+posortowane;2000;Przez kopcowanie (Heap);39159;42600;7.409
+posortowane;2000;sorted() – Timsort;;;0.009
+odwrócone;100;Bąbelkowe (Bubble);4950;9900;1.044
+odwrócone;100;Przez wybór (Selection);4950;100;0.423
+odwrócone;100;Przez wstawianie (Insertion);4950;9900;1.094
+odwrócone;100;Przez scalanie (Merge);356;672;0.194
+odwrócone;100;Szybkie (Quick);514;604;0.118
+odwrócone;100;Przez kopcowanie (Heap);944;1032;0.179
+odwrócone;100;sorted() – Timsort;;;0.001
+odwrócone;250;Bąbelkowe (Bubble);31125;62250;6.518
+odwrócone;250;Przez wybór (Selection);31125;250;2.628
+odwrócone;250;Przez wstawianie (Insertion);31125;62250;6.825
+odwrócone;250;Przez scalanie (Merge);1011;1994;0.559
+odwrócone;250;Szybkie (Quick);1588;1886;0.352
+odwrócone;250;Przez kopcowanie (Heap);3007;3182;0.551
+odwrócone;250;sorted() – Timsort;;;0.001
+odwrócone;500;Bąbelkowe (Bubble);124750;249500;27.075
+odwrócone;500;Przez wybór (Selection);124750;500;11.091
+odwrócone;500;Przez wstawianie (Insertion);124750;249500;28.456
+odwrócone;500;Przez scalanie (Merge);2272;4488;1.322
+odwrócone;500;Szybkie (Quick);3696;4208;0.841
+odwrócone;500;Przez kopcowanie (Heap);7010;7352;1.293
+odwrócone;500;sorted() – Timsort;;;0.002
+odwrócone;1000;Bąbelkowe (Bubble);499500;999000;112.748
+odwrócone;1000;Przez wybór (Selection);499500;1000;44.788
+odwrócone;1000;Przez wstawianie (Insertion);499500;999000;121.232
+odwrócone;1000;Przez scalanie (Merge);5044;9976;3.006
+odwrócone;1000;Szybkie (Quick);8406;9448;1.959
+odwrócone;1000;Przez kopcowanie (Heap);15965;16632;2.981
+odwrócone;1000;sorted() – Timsort;;;0.005
+odwrócone;2000;Bąbelkowe (Bubble);1999000;3998000;463.598
+odwrócone;2000;Przez wybór (Selection);1999000;2000;179.866
+odwrócone;2000;Przez wstawianie (Insertion);1999000;3998000;483.85
+odwrócone;2000;Przez scalanie (Merge);11088;21952;6.525
+odwrócone;2000;Szybkie (Quick);18799;20884;4.272
+odwrócone;2000;Przez kopcowanie (Heap);35964;37416;6.684
+odwrócone;2000;sorted() – Timsort;;;0.01
+prawie posortowane;100;Bąbelkowe (Bubble);197;10;0.02
+prawie posortowane;100;Przez wybór (Selection);4950;10;0.427
+prawie posortowane;100;Przez wstawianie (Insertion);104;10;0.012
+prawie posortowane;100;Przez scalanie (Merge);317;672;0.186
+prawie posortowane;100;Szybkie (Quick);483;262;0.093
+prawie posortowane;100;Przez kopcowanie (Heap);1085;1274;0.208
+prawie posortowane;100;sorted() – Timsort;;;0.001
+prawie posortowane;250;Bąbelkowe (Bubble);497;24;0.048
+prawie posortowane;250;Przez wybór (Selection);31125;24;2.653
+prawie posortowane;250;Przez wstawianie (Insertion);261;24;0.03
+prawie posortowane;250;Przez scalanie (Merge);989;1994;0.566
+prawie posortowane;250;Szybkie (Quick);1514;572;0.263
+prawie posortowane;250;Przez kopcowanie (Heap);3359;3844;0.627
+prawie posortowane;250;sorted() – Timsort;;;0.003
+prawie posortowane;500;Bąbelkowe (Bubble);997;46;0.159
+prawie posortowane;500;Przez wybór (Selection);124750;46;10.943
+prawie posortowane;500;Przez wstawianie (Insertion);522;46;0.066
+prawie posortowane;500;Przez scalanie (Merge);2232;4488;1.289
+prawie posortowane;500;Szybkie (Quick);3519;1102;0.63
+prawie posortowane;500;Przez kopcowanie (Heap);7756;8710;1.488
+prawie posortowane;500;sorted() – Timsort;;;0.005
+prawie posortowane;1000;Bąbelkowe (Bubble);2994;96;0.337
+prawie posortowane;1000;Przez wybór (Selection);499500;96;43.942
+prawie posortowane;1000;Przez wstawianie (Insertion);1047;96;0.136
+prawie posortowane;1000;Przez scalanie (Merge);4955;9976;2.912
+prawie posortowane;1000;Szybkie (Quick);8034;2308;1.42
+prawie posortowane;1000;Przez kopcowanie (Heap);17558;19364;3.311
+prawie posortowane;1000;sorted() – Timsort;;;0.01
+prawie posortowane;2000;Bąbelkowe (Bubble);5994;184;0.68
+prawie posortowane;2000;Przez wybór (Selection);1999000;184;174.306
+prawie posortowane;2000;Przez wstawianie (Insertion);2091;184;0.275
+prawie posortowane;2000;Przez scalanie (Merge);10907;21952;6.518
+prawie posortowane;2000;Szybkie (Quick);18070;4744;3.201
+prawie posortowane;2000;Przez kopcowanie (Heap);39180;42672;7.546
+prawie posortowane;2000;sorted() – Timsort;;;0.019
