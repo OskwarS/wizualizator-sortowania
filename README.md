@@ -4,8 +4,6 @@ Projekt z przedmiotu **Algorytmy i struktury danych**: wizualizacja i analiza po
 
 ![Wizualizator w trakcie sortowania szybkiego](zrzuty/02_quick_w_trakcie.png)
 
-📄 **Sprawozdanie:** [Sprawozdanie.pdf](Sprawozdanie.pdf)
-
 ## Algorytmy
 
 | Algorytm | Najlepszy | Średni | Najgorszy | Pamięć | Stabilny |
@@ -30,11 +28,10 @@ Projekt z przedmiotu **Algorytmy i struktury danych**: wizualizacja i analiza po
 Wymagany Python 3.10+ (biblioteka `tkinter` jest w standardowej instalacji).
 
 ```bash
-pip install -r requirements.txt        # tylko do wykresów i PDF
+pip install -r requirements.txt        # tylko do wykresów
 python visualizer.py                   # wizualizator
 python -m unittest -v test_sorting.py  # testy
 python benchmark.py                    # pomiary -> folder wyniki/
-python build_pdf.py                    # sprawozdanie -> Sprawozdanie.pdf
 ```
 
 ## Struktura
@@ -45,7 +42,6 @@ python build_pdf.py                    # sprawozdanie -> Sprawozdanie.pdf
 | `visualizer.py` | interfejs graficzny (tkinter) |
 | `test_sorting.py` | testy poprawności, stabilności i liczby operacji |
 | `benchmark.py` | pomiary wydajności, CSV, tabele, wykresy |
-| `build_pdf.py` | generowanie sprawozdania PDF |
 | `wyniki/` | wyniki pomiarów i wykresy |
 | `zrzuty/` | zrzuty ekranu programu |
 

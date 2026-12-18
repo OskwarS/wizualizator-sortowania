@@ -1,2 +1,1 @@
-matplotlib
-reportlab<5
+﻿matplotlib
